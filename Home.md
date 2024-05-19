@@ -9,7 +9,7 @@ Welcome to the rust_knapsack wiki!
 * Pyo3, interface with Python: https://pyo3.rs/v0.21.2/
 
 **Safety & Speed**
-* Saftey & speed, go Rust: https://medium.com/@scholarhat_/which-language-is-best-for-dsa-c1cf54421d62#:~:text=Rust%20offers%20memory%20safety%20features,safety%20and%20speed%20are%20crucial.
+* Safety & speed, go Rust: https://medium.com/@scholarhat_/which-language-is-best-for-dsa-c1cf54421d62#:~:text=Rust%20offers%20memory%20safety%20features,safety%20and%20speed%20are%20crucial.
 
 **Data structures and algorithms**
 * Rust is an ideal choice for DSA: https://www.bairesdev.com/blog/when-speed-matters-comparing-rust-and-c/
